@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "profileId": "android_keys_passthrough",
+  "name": "安卓系统键透传测试",
+  "description": "未映射 Android 原生按键时透传保持原生行为（仅 A → Space）",
+  "settings": { "deadzone": 0.15, "sensitivity": 1.0, "acceleration": 1.2, "curveGamma": 2.0, "outputRate": 120 },
+  "mappings": [
+    { "id": "a_space", "source": { "type": "button", "code": "A" }, "mode": "hold", "action": { "type": "key", "code": "SPACE" } }
+  ]
+}

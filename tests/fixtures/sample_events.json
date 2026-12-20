@@ -1,0 +1,9 @@
+[
+  { "note": "A 键按下（BTN_SOUTH=0x130=304）", "type": "EV_KEY", "code": "BTN_SOUTH", "value": 1 },
+  { "note": "A 键释放", "type": "EV_KEY", "code": "BTN_SOUTH", "value": 0 },
+  { "note": "左摇杆向右推到底（ABS_X=0x00）", "type": "EV_ABS", "code": "ABS_X", "value": 32767 },
+  { "note": "左摇杆回中", "type": "EV_ABS", "code": "ABS_X", "value": 0 },
+  { "note": "左扳机按下过半（ABS_Z=0x02）", "type": "EV_ABS", "code": "ABS_Z", "value": 200 },
+  { "note": "十字键上（ABS_HAT0Y=0x11=-1）", "type": "EV_ABS", "code": "ABS_HAT0Y", "value": -1 },
+  { "note": "十字键回中", "type": "EV_ABS", "code": "ABS_HAT0Y", "value": 0 }
+]

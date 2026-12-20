@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "profileId": "android_keys_short_long",
+  "name": "安卓系统键短按/长按测试",
+  "description": "MODE 键短按 → Android 返回键，长按 500ms → Android 主页键",
+  "settings": { "deadzone": 0.15, "sensitivity": 1.0, "acceleration": 1.2, "curveGamma": 2.0, "outputRate": 120 },
+  "mappings": [
+    {
+      "id": "mode_short_back",
+      "source": { "type": "button", "code": "MODE" },
+      "mode": "short_press",
+      "action": { "type": "key", "code": "ANDROID_BACK" }
+    },
+    {
+      "id": "mode_long_home",
+      "source": { "type": "button", "code": "MODE" },
+      "mode": "long_press",
+      "longPressMs": 500,
+      "action": { "type": "key", "code": "ANDROID_HOME" }
+    }
+  ]
+}

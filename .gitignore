@@ -1,0 +1,43 @@
+# Local Android/Gradle configuration
+local.properties
+
+# Signing material and credentials — never commit these
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+
+# Gradle, Kotlin, Android Studio and native build outputs
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+*.iml
+build/
+app/build/
+app/.cxx/
+build-native/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+*.hprof
+
+# Local agent/tool state, screenshots and planning notes
+.dsh/
+.kagent/
+.screenshots/
+Android JoyXoff.txt
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

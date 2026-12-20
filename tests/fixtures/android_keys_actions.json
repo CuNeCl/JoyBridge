@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "profileId": "android_keys_actions",
+  "name": "安卓系统键动作测试",
+  "description": "手柄按键映射到 Android 原生系统按键（BACK/MENU/HOME/SEARCH/音量/电源）",
+  "settings": { "deadzone": 0.15, "sensitivity": 1.0, "acceleration": 1.2, "curveGamma": 2.0, "outputRate": 120 },
+  "mappings": [
+    { "id": "a_android_back", "source": { "type": "button", "code": "A" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_BACK" } },
+    { "id": "b_android_menu", "source": { "type": "button", "code": "B" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_MENU" } },
+    { "id": "x_android_home", "source": { "type": "button", "code": "X" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_HOME" } },
+    { "id": "y_android_search", "source": { "type": "button", "code": "Y" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_SEARCH" } },
+    { "id": "lb_android_volume_up", "source": { "type": "button", "code": "LB" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_VOLUME_UP" } },
+    { "id": "rb_android_volume_down", "source": { "type": "button", "code": "RB" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_VOLUME_DOWN" } },
+    { "id": "start_android_power", "source": { "type": "button", "code": "START" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_POWER" } },
+    { "id": "select_android_app_switch", "source": { "type": "button", "code": "SELECT" }, "mode": "hold", "action": { "type": "key", "code": "ANDROID_APP_SWITCH" } }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "profileId": "fps_wasd",
+  "name": "游戏 WASD",
+  "description": "左摇杆映射 WASD，右摇杆映射鼠标，LT/RT 映射鼠标左右键",
+  "enabled": true,
+  "deviceMatcher": {
+    "bus": "any",
+    "vendorId": null,
+    "productId": null,
+    "nameContains": null
+  },
+  "settings": {
+    "deadzone": 0.15,
+    "squareDeadzone": false,
+    "sensitivity": 1.0,
+    "acceleration": 1.2,
+    "curveGamma": 2.0,
+    "outputRate": 120,
+    "triggerThreshold": 0.5,
+    "triggerReleaseThreshold": 0.35,
+    "mouseSpeed": 1400.0,
+    "scrollSpeed": 8.0,
+    "wasdEnterThreshold": 0.5,
+    "wasdExitThreshold": 0.35,
+    "triggerMode": "auto"
+  },
+  "mappings": [
+    {
+      "id": "left_stick_wasd",
+      "source": { "type": "stick", "code": "LEFT_STICK" },
+      "mode": "analog",
+      "action": { "type": "wasd" }
+    },
+    {
+      "id": "right_stick_mouse",
+      "source": { "type": "stick", "code": "RIGHT_STICK" },
+      "mode": "analog",
+      "action": { "type": "mouse_move", "sensitivity": 1.0 }
+    },
+    {
+      "id": "a_jump",
+      "source": { "type": "button", "code": "A" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "SPACE" }
+    },
+    {
+      "id": "b_mouse_right",
+      "source": { "type": "button", "code": "B" },
+      "mode": "hold",
+      "action": { "type": "mouse_button", "code": "RIGHT" }
+    },
+    {
+      "id": "x_reload",
+      "source": { "type": "button", "code": "X" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "R" }
+    },
+    {
+      "id": "y_use",
+      "source": { "type": "button", "code": "Y" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "E" }
+    },
+    {
+      "id": "lt_mouse_left",
+      "source": { "type": "trigger", "code": "LT" },
+      "mode": "hold",
+      "action": { "type": "mouse_button", "code": "LEFT" }
+    },
+    {
+      "id": "rt_mouse_middle",
+      "source": { "type": "trigger", "code": "RT" },
+      "mode": "hold",
+      "action": { "type": "mouse_button", "code": "MIDDLE" }
+    },
+    {
+      "id": "lb_shift",
+      "source": { "type": "button", "code": "LB" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "LEFTSHIFT" }
+    },
+    {
+      "id": "rb_ctrl",
+      "source": { "type": "button", "code": "RB" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "LEFTCTRL" }
+    },
+    {
+      "id": "dpad_arrows",
+      "source": { "type": "hat", "code": "DPAD" },
+      "mode": "hold",
+      "action": { "type": "arrow_keys" }
+    },
+    {
+      "id": "start_enter",
+      "source": { "type": "button", "code": "START" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "ENTER" }
+    },
+    {
+      "id": "select_esc",
+      "source": { "type": "button", "code": "SELECT" },
+      "mode": "hold",
+      "action": { "type": "key", "code": "ESC" }
+    }
+  ]
+}

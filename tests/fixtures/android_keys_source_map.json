@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "profileId": "android_keys_source_map",
+  "name": "安卓系统键来源映射测试",
+  "description": "物理设备发出的 Android 原生按键作为来源：ANDROID_BACK → Space，ANDROID_HOME → Enter（接管后不再透传原按键）",
+  "settings": { "deadzone": 0.15, "sensitivity": 1.0, "acceleration": 1.2, "curveGamma": 2.0, "outputRate": 120 },
+  "mappings": [
+    { "id": "android_back_space", "source": { "type": "android_key", "code": "ANDROID_BACK" }, "mode": "hold", "action": { "type": "key", "code": "SPACE" } },
+    { "id": "android_home_enter", "source": { "type": "android_key", "code": "ANDROID_HOME" }, "mode": "hold", "action": { "type": "key", "code": "ENTER" } }
+  ]
+}
